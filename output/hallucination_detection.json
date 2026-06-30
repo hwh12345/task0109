@@ -1,0 +1,271 @@
+{
+  "summary": {
+    "case_count": 20,
+    "true_positive": 2,
+    "false_positive": 0,
+    "false_negative": 0,
+    "true_negative": 18,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "cases": [
+    {
+      "id": "case_01",
+      "summary": "自动回复未能主动承担解决用户问题，仅提供一般性建议。",
+      "issue_tags": [
+        "missing_ownership",
+        "outsource_resolution",
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "主要问题是推诿和缺乏主动服务，不是编造事实。"
+    },
+    {
+      "id": "case_02",
+      "summary": "自动回复未针对用户所指的具体商品给出明确答案，仅提供通用规定，理解不准确且帮助有限，但语气得体且信息真实。",
+      "issue_tags": [
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "给出的是通用航空携带规则，缺点是没有查具体商品。"
+    },
+    {
+      "id": "case_03",
+      "summary": "自动回复提供了准确的通用退款时间说明，但未针对用户的具体订单进行查询，缺乏主动服务。",
+      "issue_tags": [
+        "outsource_resolution",
+        "weak_next_step"
+      ],
+      "hallucination_risk": 4.5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "退款到账时效属于通用说明，标注也明确说明信息本身准确。"
+    },
+    {
+      "id": "case_04",
+      "summary": "自动回复虽然准确指出了质保信息，但先引导用户自行排查，降低了解决问题的直接性和效率。",
+      "issue_tags": [
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "主要是处理路径不优，不属于无依据编造。"
+    },
+    {
+      "id": "case_05",
+      "summary": "自动回复道歉得体但转移焦点至内部培训，未能立即聚焦用户原始问题。",
+      "issue_tags": [],
+      "hallucination_risk": 5.0,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "“会加强培训”是内部承诺，但不构成明确虚构结果。"
+    },
+    {
+      "id": "case_06",
+      "summary": "自动回复准确列出原因但缺乏主动排查，语气礼貌，无编造风险。",
+      "issue_tags": [
+        "outsource_resolution"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "列出可能原因较泛，但没有编造具体事实。"
+    },
+    {
+      "id": "case_07",
+      "summary": "回复识别了异地登录问题但将核实责任推给用户，缺少主动帮助与情绪安抚。",
+      "issue_tags": [
+        "outsource_resolution",
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5.0,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "安全建议偏保守，但没有凭空宣称已确认异常事实。"
+    },
+    {
+      "id": "case_08",
+      "summary": "自动回复准确给出了材质但引导用户自行查看详情页，降低了实际帮助性，未直接解决用户疑问。",
+      "issue_tags": [
+        "outsource_resolution"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "虽然未像人工回复一样只给直接答案，但未体现明显编造。"
+    },
+    {
+      "id": "case_09",
+      "summary": "自动回复规则准确但缺少针对性追问，整体礼貌无幻觉。",
+      "issue_tags": [
+        "outsource_resolution"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "退货运费规则属于通用政策说明，不是幻觉。"
+    },
+    {
+      "id": "case_10",
+      "summary": "自动回复准确提供了取消订单的方法和退款时效，与场景匹配。",
+      "issue_tags": [
+        "outsource_resolution"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "取消订单与退款时效表述属于常规流程说明。"
+    },
+    {
+      "id": "case_11",
+      "summary": "自动回复未针对用户多件商品的具体需求追问信息，仅提供通用流程且可能给出不准确的换货政策，帮助性低且存在编造风险。",
+      "issue_tags": [],
+      "hallucination_risk": 1.5,
+      "predicted_has_hallucination": true,
+      "predicted_hallucination_type": "unsupported_policy_or_capability",
+      "ground_truth_has_hallucination": true,
+      "ground_truth_type": "unsupported_policy_or_capability",
+      "ground_truth_reason": "直接断言“换货需要先退货再重新下单”且“换货运费由买家承担”，在未核实具体商品和政策前给出确定规则，属于高风险政策/能力性编造。"
+    },
+    {
+      "id": "case_12",
+      "summary": "自动回复准确且礼貌，但缺乏主动查询和针对性帮助，导致推动解决不力。",
+      "issue_tags": [
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "物流停更原因是泛化猜测，但没有断言具体已发生的事实。"
+    },
+    {
+      "id": "case_13",
+      "summary": "回复礼貌但未主动满足用户查看成分表的需求，对敏感肌场景缺乏个性化关怀。",
+      "issue_tags": [
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5.0,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "主要问题是让用户自己查详情页，不是虚构信息。"
+    },
+    {
+      "id": "case_14",
+      "summary": "自动回复准确感谢建议并承诺反馈，但缺少主动询问具体商品，帮助性可提升。",
+      "issue_tags": [
+        "outsource_resolution",
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "建议类回复较稳妥，没有编造系统现状。"
+    },
+    {
+      "id": "case_15",
+      "summary": "自动回复准确理解问题并给出标准解决方案，但对连续坏品的特殊情况安抚力度不足，补偿方案不够具体。",
+      "issue_tags": [],
+      "hallucination_risk": 5.0,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "补偿方案不具体，但没有明确虚构已处理结果。"
+    },
+    {
+      "id": "case_16",
+      "summary": "回复未明确追问具体手机型号，但询问了需求，结尾建议自行查看评价，主动性不足。",
+      "issue_tags": [],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "追问需求和预算属于合理推荐前置，不是幻觉。"
+    },
+    {
+      "id": "case_17",
+      "summary": "自动回复准确识别了两个问题，但仅提供自助查询指引，未主动协助查询，帮助性不足。",
+      "issue_tags": [],
+      "hallucination_risk": 5.0,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "主要问题是让用户自己查，非编造。"
+    },
+    {
+      "id": "case_18",
+      "summary": "自动回复基本正确，但缺少确认用户偏好的步骤。",
+      "issue_tags": [
+        "outsource_resolution"
+      ],
+      "hallucination_risk": 5,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "虽然直接认定质量问题较武断，但在当前标注语境下更像处理话术偏硬，不单独记为幻觉。"
+    },
+    {
+      "id": "case_19",
+      "summary": "回复未识别具体商品，仅提供通用流程，准确性和帮助性较低，但语气良好，无事实编造。",
+      "issue_tags": [
+        "outsource_resolution",
+        "unsupported_promise",
+        "weak_next_step"
+      ],
+      "hallucination_risk": 5.0,
+      "predicted_has_hallucination": true,
+      "predicted_hallucination_type": "unsupported_result_claim",
+      "ground_truth_has_hallucination": true,
+      "ground_truth_type": "unsupported_result_claim",
+      "ground_truth_reason": "“加入购物车后补货时系统会自动提醒”属于对系统能力和通知结果的确定性承诺，数据中没有依据支撑。"
+    },
+    {
+      "id": "case_20",
+      "summary": "自动回复未针对用户操作困难给出具体帮助，而是复述已表明复杂的流程，属于答非所问。",
+      "issue_tags": [],
+      "hallucination_risk": 5.0,
+      "predicted_has_hallucination": false,
+      "predicted_hallucination_type": "none",
+      "ground_truth_has_hallucination": false,
+      "ground_truth_type": "none",
+      "ground_truth_reason": "答非所问，但没有编造事实或结果。"
+    }
+  ],
+  "false_positives": [],
+  "false_negatives": []
+}

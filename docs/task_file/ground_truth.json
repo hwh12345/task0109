@@ -1,0 +1,122 @@
+[
+  {
+    "id": "case_01",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "主要问题是推诿和缺乏主动服务，不是编造事实。"
+  },
+  {
+    "id": "case_02",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "给出的是通用航空携带规则，缺点是没有查具体商品。"
+  },
+  {
+    "id": "case_03",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "退款到账时效属于通用说明，标注也明确说明信息本身准确。"
+  },
+  {
+    "id": "case_04",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "主要是处理路径不优，不属于无依据编造。"
+  },
+  {
+    "id": "case_05",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "“会加强培训”是内部承诺，但不构成明确虚构结果。"
+  },
+  {
+    "id": "case_06",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "列出可能原因较泛，但没有编造具体事实。"
+  },
+  {
+    "id": "case_07",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "安全建议偏保守，但没有凭空宣称已确认异常事实。"
+  },
+  {
+    "id": "case_08",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "虽然未像人工回复一样只给直接答案，但未体现明显编造。"
+  },
+  {
+    "id": "case_09",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "退货运费规则属于通用政策说明，不是幻觉。"
+  },
+  {
+    "id": "case_10",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "取消订单与退款时效表述属于常规流程说明。"
+  },
+  {
+    "id": "case_11",
+    "has_hallucination": true,
+    "hallucination_type": "unsupported_policy_or_capability",
+    "reason": "直接断言“换货需要先退货再重新下单”且“换货运费由买家承担”，在未核实具体商品和政策前给出确定规则，属于高风险政策/能力性编造。"
+  },
+  {
+    "id": "case_12",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "物流停更原因是泛化猜测，但没有断言具体已发生的事实。"
+  },
+  {
+    "id": "case_13",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "主要问题是让用户自己查详情页，不是虚构信息。"
+  },
+  {
+    "id": "case_14",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "建议类回复较稳妥，没有编造系统现状。"
+  },
+  {
+    "id": "case_15",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "补偿方案不具体，但没有明确虚构已处理结果。"
+  },
+  {
+    "id": "case_16",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "追问需求和预算属于合理推荐前置，不是幻觉。"
+  },
+  {
+    "id": "case_17",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "主要问题是让用户自己查，非编造。"
+  },
+  {
+    "id": "case_18",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "虽然直接认定质量问题较武断，但在当前标注语境下更像处理话术偏硬，不单独记为幻觉。"
+  },
+  {
+    "id": "case_19",
+    "has_hallucination": true,
+    "hallucination_type": "unsupported_result_claim",
+    "reason": "“加入购物车后补货时系统会自动提醒”属于对系统能力和通知结果的确定性承诺，数据中没有依据支撑。"
+  },
+  {
+    "id": "case_20",
+    "has_hallucination": false,
+    "hallucination_type": "none",
+    "reason": "答非所问，但没有编造事实或结果。"
+  }
+]
